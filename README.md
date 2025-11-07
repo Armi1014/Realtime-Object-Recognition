@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="Realtime Object Recognition" src="https://github.com/user-attachments/assets/0104bc82-06a8-46b0-9878-438b5ef3d72a" />
+<img width="1024" height="462" alt="Realtime Object Recognition" src="https://github.com/user-attachments/assets/5abaf1af-f748-4035-beed-8132374e8b1b" />
 
 # YOLOv8 Object Detection
 

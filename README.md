@@ -1,3 +1,5 @@
+<img width="1024" height="1024" alt="Realtime Object Recognition" src="https://github.com/user-attachments/assets/0104bc82-06a8-46b0-9878-438b5ef3d72a" />
+
 # YOLOv8 Object Detection
 
 Simple, real-time object detection using [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics) and OpenCV.
